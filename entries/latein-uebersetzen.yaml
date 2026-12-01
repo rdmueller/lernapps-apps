@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Der Übersetzungsweg: Texte erschließen und übersetzen"
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Du bearbeitest kurze lateinische Texte in drei Stationen: vor dem Übersetzen erschließen, beim Übersetzen Satz für
+  Satz konstruieren, in gutes Deutsch bringen und prüfen, nach dem Übersetzen gliedern und deuten. Dein
+  Werkzeugkasten wächst mit jeder Seite – an Geschichten über Arion, Androclus und Daedalus.
+url: https://rdmueller.github.io/latein-uebersetzen/
+keywords:
+  - Latein übersetzen
+  - Texterschließung
+  - Konstruktionsmethode
+  - Satzbild
+  - Übersetzung prüfen
+  - Text deuten
+creator:
+  name: Ralf D. Müller
+  url: https://github.com/rdmueller
+source: https://github.com/rdmueller/latein-uebersetzen
+commit: 6c6f309d173cdb98aa9b9e52a3a6b442300470cb
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
