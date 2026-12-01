@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Sätze bauen und zerlegen
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Ein lateinischer Satz ist um sein Prädikat gebaut: Satzglieder docken als Bausteine daran an, Attribute hängen an
+  Bausteinen, Nebensätze docken als ganze Sätze an. Du findest sie mit Fragen und baust das Satzbild Kapitel für
+  Kapitel weiter. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+url: https://rdmueller.github.io/latein-saetze/
+keywords:
+  - Satzglieder
+  - Satzlehre
+  - Subjekt
+  - Prädikat
+  - Objekt
+  - adverbiale Bestimmung
+  - Prädikatsnomen
+  - Attribut
+  - KNG-Kongruenz
+  - Nebensatz
+  - Einrückmethode
+  - Satzbild
+strand: latein/satzlehre
+creator:
+  name: Ralf D. Müller
+  url: https://github.com/rdmueller
+source: https://github.com/rdmueller/latein-saetze
+commit: bbb7e4509082d16bb3af1adef303b9c1c32b36f4
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
