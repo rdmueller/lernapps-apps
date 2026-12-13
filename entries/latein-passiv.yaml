@@ -21,7 +21,7 @@ creator:
   name: Ralf D. Müller
   url: https://github.com/rdmueller
 source: https://github.com/rdmueller/latein-passiv
-commit: b714c2689c49e0cfe8394586dd9677beeb93243c
+commit: 0ba8b19e74bc26ec7ca849dc53736dd16d3615a1
 fitness:
   account: false
   install: false
